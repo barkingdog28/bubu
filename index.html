@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>for Raima</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+
+<style>
+    :root {
+        color-scheme: dark;
+        --bg: #14100f;
+        --ink: #efe3da;
+        --dim: #8f7f77;
+        --line: #3a2f2b;
+        --accent: #e8758f;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Georgia, "Times New Roman", serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 24px;
+    }
+    main { width: 100%; max-width: 420px; text-align: center; }
+
+    .small {
+        font-size: 12px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--dim);
+        margin: 0 0 28px;
+    }
+    h1 {
+        font-size: 30px;
+        font-weight: 400;
+        line-height: 1.35;
+        margin: 0 0 14px;
+    }
+    .sub { color: var(--dim); font-size: 16px; line-height: 1.7; margin: 0 0 40px; }
+
+    .btn {
+        display: inline-block;
+        padding: 14px 34px;
+        border: 1px solid var(--ink);
+        border-radius: 2px;
+        color: var(--ink);
+        text-decoration: none;
+        font-size: 15px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .btn:hover, .btn:focus-visible {
+        background: var(--ink);
+        color: var(--bg);
+        outline: none;
+    }
+
+    .hint { margin: 36px 0 0; font-size: 14px; color: var(--dim); font-style: italic; }
+    .hint b { color: var(--accent); font-weight: 400; }
+
+    details {
+        margin-top: 44px;
+        font-size: 13px;
+        color: var(--dim);
+        font-family: ui-monospace, Menlo, monospace;
+        text-align: left;
+        border-top: 1px solid var(--line);
+        padding-top: 16px;
+    }
+    summary { cursor: pointer; text-align: center; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary:hover { color: var(--ink); }
+    details ol { margin: 16px 0 0; padding-left: 20px; line-height: 1.8; }
+    code { color: var(--ink); background: #221b19; padding: 2px 6px; border-radius: 3px; word-break: break-all; }
+
+    .cursor { display: inline-block; width: 8px; height: 1em; background: var(--accent); vertical-align: -2px; margin-left: 4px; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+</style>
+</head>
+<body>
+
+<main>
+    <p class="small">for raima</p>
+    <h1>Someone kept something<br>for you.<span class="cursor" aria-hidden="true"></span></h1>
+    <!-- <p class="sub">It asks questions only you know the answers to.</p> -->
+
+    <!-- replace USERNAME and REPO, and name the release file Bubu.dmg -->
+    <a class="btn" href="https://github.com/USERNAME/REPO/releases/latest/download/Bubu.dmg" download>Open it</a>
+
+    <!-- <p class="hint">You'll need to find <b>one date</b> first.</p> -->
+
+    <!-- <details>
+        <summary>won't open?</summary>
+        <ol>
+            <li>Mac only (Apple chip). Open the downloaded file and drag Bubu into Applications.</li>
+            <li>First time: right-click Bubu → Open → Open.</li>
+            <li>Says "damaged"? Run in Terminal:<br><code>xattr -cr /Applications/Bubu.app</code></li>
+        </ol>
+    </details> -->
+</main>
+
+</body>
+</html>
